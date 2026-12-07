@@ -1,16 +1,14 @@
 """Build fabric-print panels for the five bags. Run from the repo root:
    python3 studio/scripts/make-print-files.py
 Same artwork front and back, so one file per bag per size.
-Sizes (300 dpi, 10 mm bleed included, key detail 15 mm inside the edge):
-  A  320 x 190 mm  for the 280 x 150 mm bag (Havana Spec v1 / Tech Pack v2)
-  B  374 x 204 mm  for the 334 x 164 mm bag (spec drawing 01-front, the 33 x 16 cm on the site),
-     using the same rule as A: bag size + 20 mm on every side
+Size (300 dpi, 10 mm bleed included, key detail 15 mm inside the edge):
+  320 x 190 mm for the 280 x 150 mm bag (Havana Spec v1 / Tech Pack v2). The silver frames
+  bought from Pacific Trimming (11 x 4 in, item 170989HD) are 28 cm wide, which fits this size.
 """
 from PIL import Image, ImageDraw, ImageFilter
 import os
 I = 'assets/img/'; OUT = 'studio/print/'; DPI = 300
-SIZES = {'A_320x190mm_for-28x15cm-bag': (320, 190, 280, 150),
-         'B_374x204mm_for-33x16cm-bag': (374, 204, 334, 164)}
+SIZES = {'momenti-print-files': (320, 190, 280, 150)}
 # source, horizontal anchor, vertical anchor (0 = keep left/top, 1 = keep right/bottom)
 BAGS = {'havana-1958':   ('havana-print.jpg', .5, .75),
         'miami-1959':    ('miami-photograph.jpg', .5, .86),
