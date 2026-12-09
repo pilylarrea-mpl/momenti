@@ -1,0 +1,6 @@
+{
+  "name": "momenti-marketing-agent",
+  "version": "0.1.0",
+  "description": "A marketing agent for MOMENTI: audits the site, builds a prioritised plan, does the work through your connected tools, and asks before anything is published, sent or paid for.",
+  "author": { "name": "MOMENTI" }
+}
